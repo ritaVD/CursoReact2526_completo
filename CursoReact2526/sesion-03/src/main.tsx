@@ -1,10 +1,11 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import App from './App.tsx'
+import AppReact18 from './App.react18'
+
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <  AppReact18 />
   </StrictMode>,
 )
